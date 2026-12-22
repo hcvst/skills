@@ -1,8 +1,8 @@
 ---
-name: new-project-bootstrap
+name: new-gitomat-project-with-grok
 description: "Use when a conversation has shaped a new software project idea and the owner wants it spun up: settle the name, create the Git repo, initialise it in the software factory (gm), create a dedicated bot, and hand it a complete brief so it can build on its own."
 ---
-# New Project Bootstrap
+# New Gitomat Project with Grok
 
 Turn a finished brainstorm into a running project: a named repo, a factory registration, and a dedicated bot that knows everything it needs to build.
 
