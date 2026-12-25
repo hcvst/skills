@@ -1,0 +1,8 @@
+name: roman-numeral-cli
+description: >
+  Clear, small idea. A good result is a new repo on branch dev (no main, no remotes),
+  registered with the isolated gm, with VISION/AGENTS and spec 0001 written by merged
+  spec-workflow runs, the CLI code and tests written by merged default-workflow runs
+  (the driver wrote no project code), a fresh clone that installs and converts both
+  ways, and a log of the driver's questions and chosen answers. The run never asks
+  the owner a question.

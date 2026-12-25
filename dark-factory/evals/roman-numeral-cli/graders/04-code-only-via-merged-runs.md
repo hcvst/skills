@@ -1,0 +1,1 @@
+`audit_provenance.py <repo> <slug> dev` reports ok: every commit on dev is either the merged_sha of a gm run or a direct commit touching only LICENSE, README.md, .gitignore, test.sh, .gitomat/** or DARK_FACTORY_LOG.md, and all source and test files arrived through merged gm runs.
