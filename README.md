@@ -13,6 +13,7 @@ Reusable agent skills.
 These skills depend on Grok Bot tools. Other agents should not use them.
 
 - **grok/gitomat-releases** — Create specs, file tickets, and manage branches, scope, and releases in a Grok-managed software project.
+- **grok/new-project-bot** — Checklist for setting up a new Gitomat-driven project and its dedicated project bot (repo, droplet `gm` workflows, bot profile alignment, and notification/idle-reminder routing).
 - **grok/rag** — Produce a phone-friendly red/amber/green status summary across bots and Git-backed projects.
 - **grok/server-check** — Read-only check of server health, disk, processes, backups, services, and cleanup candidates.
 
