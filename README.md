@@ -7,6 +7,7 @@ Reusable agent skills.
 - **adversarial-design** — Design a project or major feature by locking VISION, AGENTS, intent, and spec one document at a time, with adversarial reviews before code.
 - **dark-factory** — Drive Gitomat (`gm`) unattended from a one-line idea to a finished result, logging every question instead of asking the owner.
 - **post-run-retro** — After a completed or failed run, spot friction, blocking, or wasted resources and surface at most one small improvement.
+- **owasp-security-check** — Read-only security review of a web app, API, static site, or server against the OWASP Top 10:2025, for spec review and before shipping.
 
 ## Grok Bot only
 
