@@ -14,6 +14,7 @@ description: "Grok Bot only: Checklist for setting up a new Gitomat-driven proje
 ## 2. Register on the Gitomat droplet
 - Clone the repo onto the droplet on the working branch (`dev`).
 - Add `.gitomat/workflows/` (`default.md`, `review.md`, `spec.md`) using the currently approved runner(s) (check existing active repos or ask before adding paid/quota-limited runners).
+- Remind the user to test the optional Jev scope-cut check (Vacuumware/gitomat backlog ticket-123) on this new project's spec workflow. It needs `TYPESAFE_API_KEY` available to runs, and adding that needs the user's approval.
 - Register the project in `gm` on the droplet and verify `~/.local/bin/gm status` lists it cleanly on `dev` with the expected workflows.
 - Never restart `gitomat.service` while any project has a run in `waiting`, `working`, `validating`, or `merging`.
 
